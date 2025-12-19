@@ -1,0 +1,26 @@
+# 服务名称
+spring:
+  application:
+    name: beacon-api
+  # 多环境
+  profiles:
+    active: dev
+  # nacos注册中心地址
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 192.168.146.200:8848
+        # 用户名
+        username: ${NACOS_USERNAME}
+        # 密码
+        password: ${NACOS_PASSWORD}
+      # nacos配置中心地址:
+      config:
+        server-addr: 192.168.146.200:8848
+        file-extension: yml
+        # 用户名
+        username: ${NACOS_USERNAME}
+        # 密码
+        password: ${NACOS_PASSWORD}
+
+        # beacon-api-dev.yml
